@@ -10,6 +10,11 @@ static constexpr int screen_width = 1000;
 static constexpr int screen_height = 1000;
 static const char *window_title = "Tilesets";
 
+/*
+ * ideally, this should be a separate file
+ * and loading that file would
+ * essentially load level data
+ */
 int tile_map[10][10] = {
     0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
     0, -1, -1, -1, -1, -1, -1, -1, -1, 0,
